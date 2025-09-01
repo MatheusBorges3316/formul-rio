@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulário</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Formulário de Cadastro</h1>
+  <form id="meuFormulario">
+    <label>Nome:
+      <input type="text" name="nome" required>
+    </label>
+
+    <label>Email:
+      <input type="email" name="email" required>
+    </label>
+
+    <label>Senha:
+      <input type="password" name="senha" required>
+    </label>
+
+    <label>Idade:
+      <input type="number" name="idade" min="0">
+    </label>
+
+    <label>Data de Nascimento:
+      <input type="date" name="dataNascimento">
+    </label>
+
+    <label>Gênero:</label>
+    <fieldset>
+      <label><input type="radio" name="genero" value="Masculino"> Masculino</label>
+      <label><input type="radio" name="genero" value="Feminino"> Feminino</label>
+      <label><input type="radio" name="genero" value="Outro"> Outro</label>
+    </fieldset>
+
+    <label>Interesses:</label>
+    <fieldset>
+      <label><input type="checkbox" name="interesses" value="Esportes"> Esportes</label>
+      <label><input type="checkbox" name="interesses" value="Música"> Música</label>
+      <label><input type="checkbox" name="interesses" value="Tecnologia"> Tecnologia</label>
+    </fieldset>
+
+    <label>Estado:
+      <select name="estado">
+        <option value="">Selecione</option>
+        <option value="SP">São Paulo</option>
+        <option value="RJ">Rio de Janeiro</option>
+        <option value="MG">Minas Gerais</option>
+      </select>
+    </label>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <h2>Resultado:</h2>
+  <pre id="resultado"></pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
